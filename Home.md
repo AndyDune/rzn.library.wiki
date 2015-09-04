@@ -6,5 +6,4 @@
 
 [Примеры инструкций для sprint.migration](Примеры инструкций для sprint.migration)
 
-[CIBlockElement::GetList не делать запрос и вернуть SQL](CIBlockElement::GetList не делать запрос и вернуть SQL)
-
+[CIBlockElement::GetList не делать запрос и вернуть SQL](CIBlockElement-GetList не делать запрос и вернуть SQL)
