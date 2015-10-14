@@ -44,7 +44,7 @@ protected function makePackage($page, $perStep, $value)
 
 ### Выборка количества записей по фильтру
 
-Выбирается так же как и список, только без параметра _arNavStartParams_ с (Важно!) с параметром _arGroupBy_ установленным в пустой массив **[]**
+Выбирается так же как и список, только без параметра _arNavStartParams_ с (Важно!) с параметром _arGroupBy_ установленным в пустой массив **[ ]**
 
 ```php
 $countMax = CIBlockElement::GetList(['ID' => 'ASC'], $filter, [],    false, ['ID']);
